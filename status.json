@@ -1,11 +1,29 @@
 {
- "generated_at": "2026-12-01T13:30:50",
+ "generated_at": "2026-12-01T14:00:58",
  "source": "cloud",
  "entries": {
   "e6c918": {
-   "full": [],
-   "full_count": 0,
-   "partial": 1,
+   "full": [
+    {
+     "date": "2026-12-12",
+     "legs": [
+      {
+       "hut": "Clinton Hut",
+       "n": 1
+      },
+      {
+       "hut": "Mintaro Hut",
+       "n": 1
+      },
+      {
+       "hut": "Dumpling Hut",
+       "n": 1
+      }
+     ]
+    }
+   ],
+   "full_count": 1,
+   "partial": 0,
    "single": [],
    "single_count": 0
   }
