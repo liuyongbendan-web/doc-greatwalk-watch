@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T10:01:00",
+ "generated_at": "2026-12-03T10:15:43",
  "source": "cloud",
  "entries": {
   "e6c918": {
@@ -9,15 +9,15 @@
      "legs": [
       {
        "hut": "Clinton Hut",
-       "n": 3
+       "n": 1
       },
       {
        "hut": "Mintaro Hut",
-       "n": 3
+       "n": 1
       },
       {
        "hut": "Dumpling Hut",
-       "n": 3
+       "n": 1
       }
      ]
     }
