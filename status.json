@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T14:45:38",
+ "generated_at": "2026-12-05T15:00:57",
  "source": "cloud",
  "entries": {
   "e6c918": {
@@ -23,7 +23,7 @@
     }
    ],
    "full_count": 1,
-   "partial": 1,
+   "partial": 0,
    "single": [],
    "single_count": 0
   }
