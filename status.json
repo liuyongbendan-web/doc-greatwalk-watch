@@ -1,28 +1,28 @@
 {
- "generated_at": "2026-12-08T19:45:42",
+ "generated_at": "2026-12-08T20:30:49",
  "source": "cloud",
  "entries": {
   "e6c918": {
    "full": [
     {
-     "date": "2026-12-10",
+     "date": "2026-12-11",
      "legs": [
       {
        "hut": "Clinton Hut",
-       "n": 2
+       "n": 1
       },
       {
        "hut": "Mintaro Hut",
-       "n": 2
+       "n": 1
       },
       {
        "hut": "Dumpling Hut",
-       "n": 2
+       "n": 1
       }
      ]
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-24",
      "legs": [
       {
        "hut": "Clinton Hut",
@@ -40,7 +40,7 @@
     }
    ],
    "full_count": 2,
-   "partial": 0,
+   "partial": 1,
    "single": [],
    "single_count": 0
   }
