@@ -234,7 +234,7 @@ def push(message="Update watchlist"):
         _git("add", "watchlist.json")
         if _git("diff", "--cached", "--quiet").returncode == 0:
             return True, "没有变化"
-        c = _git("commit", "-q", "-m", message, "-m", "Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>")
+        c = _git("commit", "-q", "-m", message, "-m", "Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>")
         if c.returncode != 0:
             return False, (c.stderr or c.stdout).strip()[:200]
         r = _git("pull", "--rebase", "-q", "origin", "main")

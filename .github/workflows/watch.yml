@@ -1,9 +1,9 @@
 name: DOC Great Walk availability watch
 
 on:
-  schedule:
-    # Every 15 minutes. GitHub may delay scheduled runs by 5-20 min at peak.
-    - cron: "*/15 * * * *"
+  # Paused 2026-12-19 (Robin): no scheduled runs. To resume, restore:
+  # schedule:
+  #   - cron: "*/15 * * * *"
   workflow_dispatch:
 
 concurrency:
